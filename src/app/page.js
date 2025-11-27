@@ -1,66 +1,31 @@
-import Image from "next/image";
-import styles from "./page.module.css";
-
+import Bootstrap from "bootstrap/dist/css/bootstrap.min.css";
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
+    <>
+      <main className="container d-flex flex-column justify-content-center align-items-center text-center" style={{ minHeight: "100vh" }}>
+        
+        <h1 className="mb-3">Welcome to JustDial App</h1>
+        <p className="mb-4">This is the home page.</p>
+
+        <div className="d-flex flex-column gap-3 w-100 align-items-center">
           <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+            href="/cities"
             target="_blank"
-            rel="noopener noreferrer"
+            className="btn btn-primary w-50"
           >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+            View Cities
           </a>
+
           <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+            href="/api/cities"
             target="_blank"
-            rel="noopener noreferrer"
+            className="btn btn-outline-primary w-50"
           >
-            Documentation
+            View Cities in JSON Format
           </a>
         </div>
+
       </main>
-    </div>
+    </>
   );
 }
